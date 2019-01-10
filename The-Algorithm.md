@@ -27,5 +27,9 @@
 ![image](https://user-images.githubusercontent.com/44750316/50998758-1f0c6e80-1531-11e9-992e-901a5f37c3c9.png)
 
 
+### In conclusion, the automated system we built will perform all the analyzes needed for the player, in order to reach all the fruits safely and quickly. 
 
-  
+Hope you Enjoyed!
+Elad and yoav.
+
+![image](https://user-images.githubusercontent.com/44750316/50999548-16b53300-1533-11e9-8eae-fea964fac3ff.png)
